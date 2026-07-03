@@ -2,7 +2,7 @@
 _Personalidad Artificial Controlada por Objetivos_
 
 ## Instalación de ROS 2 jazzy
-Revisa nuestra [[InstalarROS2|Guía de Instalación]]. 
+Revisa nuestra [Guía de Instalación](InstalarROS2).
 
 ## Dispositivos de cómputo
 
