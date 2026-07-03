@@ -1,3 +1,3 @@
 ### Empezando
-* [Inicio](Home)
+* [Home](Home)
     * [Guía de Instalación](InstalarROS2)
