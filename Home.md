@@ -1,6 +1,9 @@
 # P.A.C.O.
 _Personalidad Artificial Controlada por Objetivos_
 
+## Instalación de ROS 2 jazzy
+Revisa nuestra [[InstalarROS2|Guía de Instalación]]. 
+
 ## Dispositivos de cómputo
 
 El código de P.A.C.O. se distribuye actualmente entre los siguientes componentes de hardware:
